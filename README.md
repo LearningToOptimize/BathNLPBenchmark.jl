@@ -1,4 +1,4 @@
-# BatchNLPSolver.jl
+# BatchNLPBenchmark.jl
 
 Repo for exploratory work for building and solving multiple linear systems in batch mode using Julia and GPU acceleration (in optimization pipelines).
 
